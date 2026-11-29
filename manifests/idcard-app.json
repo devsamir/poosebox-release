@@ -1,11 +1,11 @@
 {
+  "notes": "Poosebox idcard-app v1.1.5",
+  "pub_date": "2026-11-29T09:08:21Z",
+  "version": "1.1.5",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/idcard-app-v1.1.4/poosebox_1.1.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdFpnb0RQQkdYMDhNTjluM01rV1VMY1UxZTJNV3NZaEhLMTZtQStoQ2tqVU02SEpZUlIxaE44eGpiQjgxOTZ3ZGQ3UGRFbFVpUHJVMnQyWE1JTU51YUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTY5MDY1CWZpbGU6cG9vc2Vib3hfMS4xLjRfeDY0LXNldHVwLmV4ZQo0MUxRa1JLU0g2eFJyM3B4U0NYVWJzdGk1U1F2YjRoRVROUXNUTi9UclFTYzhITWpsVnFjYkNEOFpVVXI4RGdWcTg5ZXZLdEdhN1pMWE9yZGkrTkVCdz09Cg=="
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/idcard-app-v1.1.5/poosebox_1.1.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdFRNMndwMlZieFhWK2NOTUFmTDZmNUtvSWI1Vk5pWncyOGFIQU1MVGFQVk5ZOG9YUnRjdW14N1N1OGdwcUhuM0lRbytPUnAvQXc2b010VE9iTDNXWXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQzMjk4CWZpbGU6cG9vc2Vib3hfMS4xLjVfeDY0LXNldHVwLmV4ZQpKSXdFWG5DOEhlRjFzQXJFcFFGa0dLdDZmRjlSK2x4QmFsNVJKTHVEQ2hORlR3bnRqYmthbDhKYi95bzNRSVNuWkZqRXhpM3BVb2tPMUI2blVsdTRBUT09Cg=="
     }
-  },
-  "pub_date": "2026-10-21T07:51:09Z",
-  "notes": "Poosebox idcard-app v1.1.4",
-  "version": "1.1.4"
+  }
 }
