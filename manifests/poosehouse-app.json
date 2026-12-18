@@ -1,11 +1,11 @@
 {
-  "version": "1.0.14",
-  "notes": "Poosehouse v1.0.14",
-  "pub_date": "2026-12-18T08:49:04Z",
+  "pub_date": "2026-12-18T09:19:30Z",
+  "notes": "Poosehouse v1.0.15",
+  "version": "1.0.15",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-app-v1.0.14/Poosehouse_1.0.14_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdFVyMkJmYUdxQXlyakxtbG9OemtUQkNWWDdUVmVRbmt4QkFtSWNwYlJvTFhDMnU1Z3VRRzZxYUtJdU5QVUJ3Ui9EbHRXU2ZIb3dxV1pSZXYwalRnbVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgzNzQwCWZpbGU6UG9vc2Vob3VzZV8xLjAuMTRfeDY0LXNldHVwLmV4ZQptK01QZzdVZEYzNm9IcFNxTGRKSnR3c2pCUExxb2F5K3NHVWgvTVd3Mm9FZjhETDdnTnNlOTlUM3pGVW9vV3FnM0cvdzJUSkJHMWZNK3JIMzFyQWFBZz09Cg=="
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-app-v1.0.15/Poosehouse_1.0.15_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdFhwL3NLbEU4L0JhemsyU3NRa0VuMDdlY01BYkthRGFGZWt0blVxdXNCYW5yWS9XVURIVTJuRERkSStFc0prNW45UGIyTTRnY3VPZFVmcXpIc0lIcEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg1NTY0CWZpbGU6UG9vc2Vob3VzZV8xLjAuMTVfeDY0LXNldHVwLmV4ZQpoTEVpVWpuamtkaHQ2ZnhDOVpZNndqdXNmMzdleEsvdUJON2VwR3oyNDZ3TVdSUWtFTkFxWmdUVENJWjRVM21VSXAxRUpzMXJJMkJQV1kya2xRL0xCUT09Cg=="
     }
   }
 }
