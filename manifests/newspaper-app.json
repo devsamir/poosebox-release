@@ -1,11 +1,11 @@
 {
-  "version": "1.6.13",
+  "pub_date": "2026-12-19T12:10:39Z",
+  "version": "1.6.14",
+  "notes": "Poosebox newspaper-app v1.6.14",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/newspaper-app-v1.6.13/poosebox_1.6.13_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdGY4UytUQm84QXBtRUxtOU4wcmNuS2tTVUZPYlk3UWFRQ0dIZGxyK1VNQTA4QmZFK1lQT2NqYXRoLzFsZnVsOUJ5OXFhZENOZ3d2Mm1YMmNpK2daV2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NjUyCWZpbGU6cG9vc2Vib3hfMS42LjEzX3g2NC1zZXR1cC5leGUKMDl3T2h2bjhHcUQ3aUZWQVhESis0bkZzUG1Dam5sNFk3NWhDZElIS0M2dUpET2lOYm50RUxoNTRXbEZUMVhvM0FjdUo0SXFtam5LSFZjV1ZFdGs5REE9PQo="
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/newspaper-app-v1.6.14/poosebox_1.6.14_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdFZqS2Z6T3VMUC90OFNESUNJczNjeTIzbnplN0E3OUh5amJsZUtKclhBRGJveXd2a1RiNDB4TitZSDBEMU4yeUFMLzR6RjNZcW9pMExqOFR5MlE4UUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyMjM1CWZpbGU6cG9vc2Vib3hfMS42LjE0X3g2NC1zZXR1cC5leGUKNDJyVmRoNWZFdjBnZy9EVXFTb2U0VFZ5T1YvNzFiU1cxV1lMMDV5NFkvejBzMFVGNWpMcVFEVWdLQkoyUTF0eTlIYnAvMGZ5VXU2TEp2NVJwdUdlQmc9PQo="
     }
-  },
-  "notes": "Poosebox newspaper-app v1.6.13",
-  "pub_date": "2026-11-29T10:20:56Z"
+  }
 }
