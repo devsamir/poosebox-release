@@ -1,19 +1,19 @@
 {
-  "version": "0.1.13",
-  "pub_date": "2026-12-19T10:49:31.4461227Z",
-  "notes": "Poosehouse Station v0.1.13",
+  "version": "0.1.14",
+  "notes": "Poosehouse Station v0.1.14",
+  "pub_date": "2026-12-23T02:45:53.4712876Z",
   "platforms": {
-    "windows-x86_64-nsis": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-station-v0.1.13/poosehouse-station_0.1.13_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlJka3hUamJDRXZpQWR6bXRWVit0UkNwSkxDV1h6Zm4zblR5TWxTeWNDaXNpeUNFcGYvOStVMThKZGZlNklPQktiaXZCc0c0MU9JVDFSYnNEU2NUeFBWdWh6ak13d1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc3MzY2CWZpbGU6cG9vc2Vob3VzZS1zdGF0aW9uXzAuMS4xM194NjQtc2V0dXAuZXhlCnAvYjQzVlJ3OS82K0YyR2d3dnE5SjBTVDJPKy9IOHdRcnJOVDZMbEd6OVdaS25uS0RLMkRPTWlXQm0yclhXUVNvbktmMEpFS2I4VlJFVDgyWDNwWEFnPT0K"
+    "windows-x86_64": {
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-station-v0.1.14/poosehouse-station_0.1.14_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlJka3hUamJDRXIzWk81eEtsQkgvejVSazhKazZ4MkVWS1p2SXNBTG9DRkFHU3phSjNGY24rRUVJMzBvK3dIK1BjazFpV1ByaFc3UE9UcXVMaVc4cTRWRmFQUFMvTndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzOTQ5CWZpbGU6cG9vc2Vob3VzZS1zdGF0aW9uXzAuMS4xNF94NjQtc2V0dXAuZXhlCnFLT1pZV2dSRERRMkJYNUFYSDBZcGNQUTNPcTJFQ0x4Umlvc3lZRjQ2YUdBQ3lXVHQ3aWdzL3AvQUlLcVJuQ1B5aTQ3V0ZXOGpDc1dXMFVjMzV5ZEFBPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-station-v0.1.13/poosehouse-station_0.1.13_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlJka3hUamJDRWk3RWZ4NDNmM0VwdU1DTjBtczFFbjJ3NW45dmxWamhFeGptcVQwYUd6NVFJRDFsZncyQVE4UGwxYThtdlgwb0orRm5uSTU0eWxoc2VmdkI3aHNza2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc3MzY1CWZpbGU6cG9vc2Vob3VzZS1zdGF0aW9uXzAuMS4xM194NjRfZW4tVVMubXNpCnRGSVZHN1BsenJFeHltRHkrMnYvVlZUYUtOTTJJNktkNDQ2NjlVOC9EU3FsMzFYaEtKdWZ6elJRNXE4STVMSm84UHdHUEprYkN2SGlTNlVtRWRpb0NRPT0K"
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-station-v0.1.14/poosehouse-station_0.1.14_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlJka3hUamJDRXMwVW4yREdudENOdVg0cFM1TkpMZ3dKeDF5Z2s4RHdBZzJLNFNCa0wyUmlJSTBYZTh3QjR5MFFhYURIdDJYaFVZaFNzVTRXdVdNUWh1b1duTnhNZ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzOTQ5CWZpbGU6cG9vc2Vob3VzZS1zdGF0aW9uXzAuMS4xNF94NjRfZW4tVVMubXNpCldXYk1wLzRkMnl0SWVVSUQwbjNXNVZKL01FbTc1VUdGaFpwcXowbUtQWVdqUm9XQzRXVk9VbXM3bEFMeVA3eGVNaGhYdWZ5ajVYTlF3RUdaUWd0c0NBPT0K"
     },
-    "windows-x86_64": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-station-v0.1.13/poosehouse-station_0.1.13_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlJka3hUamJDRXZpQWR6bXRWVit0UkNwSkxDV1h6Zm4zblR5TWxTeWNDaXNpeUNFcGYvOStVMThKZGZlNklPQktiaXZCc0c0MU9JVDFSYnNEU2NUeFBWdWh6ak13d1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc3MzY2CWZpbGU6cG9vc2Vob3VzZS1zdGF0aW9uXzAuMS4xM194NjQtc2V0dXAuZXhlCnAvYjQzVlJ3OS82K0YyR2d3dnE5SjBTVDJPKy9IOHdRcnJOVDZMbEd6OVdaS25uS0RLMkRPTWlXQm0yclhXUVNvbktmMEpFS2I4VlJFVDgyWDNwWEFnPT0K"
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/poosehouse-station-v0.1.14/poosehouse-station_0.1.14_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlJka3hUamJDRXIzWk81eEtsQkgvejVSazhKazZ4MkVWS1p2SXNBTG9DRkFHU3phSjNGY24rRUVJMzBvK3dIK1BjazFpV1ByaFc3UE9UcXVMaVc4cTRWRmFQUFMvTndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzOTQ5CWZpbGU6cG9vc2Vob3VzZS1zdGF0aW9uXzAuMS4xNF94NjQtc2V0dXAuZXhlCnFLT1pZV2dSRERRMkJYNUFYSDBZcGNQUTNPcTJFQ0x4Umlvc3lZRjQ2YUdBQ3lXVHQ3aWdzL3AvQUlLcVJuQ1B5aTQ3V0ZXOGpDc1dXMFVjMzV5ZEFBPT0K"
     }
   }
 }
