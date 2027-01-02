@@ -1,11 +1,11 @@
 {
-  "version": "2.5.8",
-  "notes": "Poosebox reguler-app v2.5.8",
+  "pub_date": "2027-01-02T06:09:45Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/devsamir/poosebox-release/releases/download/reguler-app-v2.5.8/poosebox_2.5.8_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdGNWS0tWLzBtRmQ2c0trNngwa0NCOEt3QjJSL0JvSjNzYk9BY3Y3aU1meWVlYWg4TUY1MGlWbDZPZ2hoU3preXVvZUJzVDRYVGJrTVV2cTVqM3NXbHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA2NDg5CWZpbGU6cG9vc2Vib3hfMi41LjhfeDY0LXNldHVwLmV4ZQp3eFgvV0FZdUVHYjV6cHRGakx4U3NhTDhzdnpjRSt1OXB5enZNOHRKSW9sL2J5TWN4dmlEN29FTFVYVVZyYXpwbDBtN1kxN0hJYmx4bVFpN3gwZVZBQT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK08wUGJkVUxCdFIwYmNhQkV0N2NWV1ppUy9KREUrUS93QlNLbmY0MW00MGVwNVU5ZjhTaldzbEJyNG15WFVzL1l1cW00enhwUVRHeDBqalVMYS9nZXQ2U3N2Qk1BOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcwMTgyCWZpbGU6cG9vc2Vib3hfMi41LjlfeDY0LXNldHVwLmV4ZQpSRUdvQ2tBZjJVZ05sV0FwajFoZDd6MTV5SCtqZHdwSnViYlA1bXhIdXhQeURzWHcrVDcrOFRzVGxPT2t3Rk5YcVNKVkxBNyt1NmFhelYreWQyWTdCZz09Cg==",
+      "url": "https://github.com/devsamir/poosebox-release/releases/download/reguler-app-v2.5.9/poosebox_2.5.9_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-22T02:28:13Z"
+  "version": "2.5.9",
+  "notes": "Poosebox reguler-app v2.5.9"
 }
